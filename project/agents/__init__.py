@@ -1,0 +1,1 @@
+""" multi-agent system for financial council project """

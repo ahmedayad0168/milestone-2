@@ -1,0 +1,11 @@
+# FinCouncil - Milestone 2 agentic systems
+# python 3.12 recommended (3.10+ works)
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-groq>=1.0.0
+langgraph>=1.0.0
+langgraph-supervisor>=0.0.24
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+ddgs>=9.0.0
+pytest>=8.0.0

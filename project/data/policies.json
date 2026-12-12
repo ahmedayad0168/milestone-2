@@ -1,0 +1,145 @@
+[
+  {
+    "id": "POL-DOA-001",
+    "topic": "Delegation of Authority - Tier 1 (Department Manager)",
+    "rule": "Any commitment with a total value at or below USD 25,000 may be approved by the submitting department manager.",
+    "clauses": [
+      "Total value means the full contract value, including one-off fees, implementation, licences and support.",
+      "The department manager must confirm that budget is available in the current fiscal year.",
+      "Approved commitments are recorded in the procurement register within 5 business days.",
+      "Tier 1 approval does not waive the procurement, vendor risk, security or data protection policies."
+    ]
+  },
+  {
+    "id": "POL-DOA-002",
+    "topic": "Delegation of Authority - Tier 2 (Chief Financial Officer)",
+    "rule": "Commitments above USD 25,000 and at or below USD 100,000 require approval by the Chief Financial Officer.",
+    "clauses": [
+      "The request must include the deterministic financial metrics: ROI, payback months and NPV at a 10% discount rate.",
+      "The CFO may approve with conditions, for example a reduced scope, a shorter term or a staged payment schedule.",
+      "Tier 2 approvals are reported to the audit committee in the quarterly spend review.",
+      "Multi-year commitments are approved on total contract value, not on the annual instalment."
+    ]
+  },
+  {
+    "id": "POL-DOA-003",
+    "topic": "Delegation of Authority - Tier 3 (Chief Executive Officer and Investment Committee)",
+    "rule": "Commitments above USD 100,000 require the Chief Executive Officer and the investment committee, with a documented committee memo.",
+    "clauses": [
+      "The committee memo must state the recommended decision, the risk level, the financial findings and the required next actions.",
+      "A positive NPV at a 10% discount rate and a payback period of 24 months or less are expected; a negative NPV or a longer payback must be explicitly justified.",
+      "The investment committee meets monthly; urgent requests need written CEO sponsorship before the next meeting.",
+      "Any commitment above USD 250,000 also requires a board information item after the decision."
+    ]
+  },
+  {
+    "id": "POL-DOA-004",
+    "topic": "Delegation of Authority - Anti-Splitting and Aggregation",
+    "rule": "A single business need must not be split into several smaller requests to stay below an approval threshold.",
+    "clauses": [
+      "Requests to the same vendor for the same business need within a rolling 12 months are aggregated.",
+      "Aggregated value determines the delegation of authority tier, regardless of how many purchase orders are raised.",
+      "Suspected splitting must be escalated to the CFO and recorded as a compliance finding.",
+      "Renewals and change orders count towards the aggregated value of the original commitment."
+    ]
+  },
+  {
+    "id": "POL-PROC-001",
+    "topic": "Procurement - Sourcing and Competitive Bidding",
+    "rule": "Commitments above USD 25,000 require at least three written vendor quotes or a documented sole-source justification.",
+    "clauses": [
+      "Quotes must be comparable on scope, term and service levels.",
+      "Sole-source justification requires a technical or regulatory reason approved by procurement.",
+      "The chosen vendor is the best value for money, not automatically the lowest price.",
+      "Single-source spend above USD 100,000 is reported to the investment committee."
+    ]
+  },
+  {
+    "id": "POL-PROC-002",
+    "topic": "Procurement - Contract Terms and Exit",
+    "rule": "Every contract above USD 25,000 must be terminable for convenience with no more than 60 days notice and must not auto-renew for more than 12 months.",
+    "clauses": [
+      "Payment is tied to delivery milestones; no more than 30% is paid before delivery.",
+      "Contracts must state the exit plan and the data return or deletion obligations.",
+      "Unlimited price escalation clauses and uncapped indemnities are not acceptable.",
+      "Contracts above USD 100,000 are reviewed by legal before signature."
+    ]
+  },
+  {
+    "id": "POL-VEND-001",
+    "topic": "Vendor Risk - Due Diligence and Financial Viability",
+    "rule": "Vendors receiving more than USD 25,000 per year require a documented risk assessment covering security, financial viability and references.",
+    "clauses": [
+      "The assessment records a risk level of low, medium or high and the reasons for it.",
+      "A high risk assessment requires human review before the commitment is signed.",
+      "Two customer references of comparable size are required for new vendors.",
+      "Vendors with less than 24 months of trading history are treated as high risk unless the CFO decides otherwise."
+    ]
+  },
+  {
+    "id": "POL-VEND-002",
+    "topic": "Vendor Risk - Concentration and Critical Dependency",
+    "rule": "No single vendor may hold more than 30% of a department's annual third-party spend without a documented continuity plan.",
+    "clauses": [
+      "Critical dependencies require a documented exit plan and a tested fallback.",
+      "Multi-year lock-in beyond 36 months needs CFO approval even when the amount is below the tier 2 threshold.",
+      "Concentration risk is reported in the quarterly vendor review.",
+      "Acquisitions of critical vendors are treated as a new vendor risk assessment."
+    ]
+  },
+  {
+    "id": "POL-DATA-001",
+    "topic": "Data Protection - Personal Data and Processing Agreements",
+    "rule": "Any vendor that processes personal data must sign a data processing agreement before the first data transfer.",
+    "clauses": [
+      "Collect and share the minimum personal data needed for the stated purpose.",
+      "The data processing agreement must cover purpose limitation, retention, breach notification within 72 hours and audit rights.",
+      "Personal data must not be used to train vendor models without explicit written consent.",
+      "A missing data processing agreement is a compliance finding and blocks go-live."
+    ]
+  },
+  {
+    "id": "POL-DATA-002",
+    "topic": "Data Protection - Cross-Border Transfer and Residency",
+    "rule": "Transferring personal data outside the EEA or the United States requires data protection officer approval and standard contractual clauses.",
+    "clauses": [
+      "The vendor must name the hosting regions and the sub-processors used.",
+      "Government access requests must be disclosed to the data protection officer.",
+      "Data residency commitments must be contractual, not only stated in marketing material.",
+      "A transfer without approved safeguards is escalated as high risk."
+    ]
+  },
+  {
+    "id": "POL-SEC-001",
+    "topic": "Security Review - SaaS and Third-Party Systems",
+    "rule": "Third-party SaaS with production access requires a security review before signature, covering SOC 2 Type II or ISO 27001 evidence and a penetration test within the last 12 months.",
+    "clauses": [
+      "Single sign-on and role-based access are required for any system holding company data.",
+      "The vendor must commit to a remediation window for critical vulnerabilities of 30 days.",
+      "Production access for vendor staff requires approval and is time-limited.",
+      "Missing certification evidence is recorded as a condition of approval."
+    ]
+  },
+  {
+    "id": "POL-FIN-001",
+    "topic": "Financial Analysis - ROI, Payback and NPV Thresholds",
+    "rule": "Proposals are expected to show an ROI of at least 20%, a payback period of 24 months or less and a positive NPV at a 10% discount rate.",
+    "clauses": [
+      "Financial metrics are calculated by the deterministic python tools, never estimated by the language model.",
+      "Benefits must be traceable to a budget line, a cost saving or a documented revenue assumption.",
+      "A proposal that misses a threshold may still proceed with conditions, but the gap must be stated in the memo.",
+      "A negative NPV requires an explicit strategic justification and investment committee approval."
+    ]
+  },
+  {
+    "id": "POL-SIGN-001",
+    "topic": "Sign-off - Human Review and Decision Memo",
+    "rule": "Every recommendation requires a decision memo with the decision, risk level, delegation of authority tier, findings and next actions; amounts above USD 100,000, high risk proposals and reject or escalate decisions require human review.",
+    "clauses": [
+      "The decision memo is signed by the approver named in the delegation of authority tier.",
+      "Rejected or escalated proposals must record the reason for the decision.",
+      "The agent trace is retained with the memo so the committee can audit how the recommendation was produced.",
+      "No commitment is signed on the strength of the language model output alone."
+    ]
+  }
+]

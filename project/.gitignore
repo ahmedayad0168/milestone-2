@@ -1,0 +1,27 @@
+# secrets - never commit a real key
+.env
+.env.*
+!.env.example
+
+# virtual environments (the venv for this project is created as: python -m venv air)
+air/
+venv/
+.venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+
+# generated output
+outputs/
+*.zip

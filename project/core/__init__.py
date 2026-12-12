@@ -1,0 +1,1 @@
+"""core functionality for financial council project"""

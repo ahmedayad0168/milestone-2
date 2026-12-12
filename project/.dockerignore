@@ -1,0 +1,30 @@
+# never copy secrets or local state into the image
+.env
+.env.*
+!.env.example
+
+# virtual environments
+air/
+venv/
+.venv/
+env/
+
+# python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+
+# not needed at runtime
+tests/
+.git/
+.gitignore
+*.zip
+outputs/

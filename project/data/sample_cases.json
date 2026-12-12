@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "case-1-tier1-crm-seat-consolidation",
+    "expected_doa_tier": "tier 1 - department manager",
+    "exercises": "tier 1, clean approval, positive NPV",
+    "proposal": {
+      "title": "CRM seat consolidation",
+      "department": "Sales Operations",
+      "vendor": "HubSpot",
+      "amount": 18400.0,
+      "expected_annual_benefit": 9800.0,
+      "project_years": 3,
+      "description": "Consolidate 42 duplicate CRM seats into the existing HubSpot contract, add the reporting add-on, and cancel two overlapping point tools. The saving comes from the cancelled subscriptions plus 6 hours per week of manual reporting time. Vendor is an existing supplier with a current data processing agreement."
+    }
+  },
+  {
+    "case_id": "case-2-tier2-warehouse-robotics-pilot",
+    "expected_doa_tier": "tier 2 - chief financial officer",
+    "exercises": "tier 2, three quotes, payback under 24 months",
+    "proposal": {
+      "title": "Warehouse robotics pilot",
+      "department": "Operations",
+      "vendor": "Locus Robotics",
+      "amount": 72000.0,
+      "expected_annual_benefit": 41000.0,
+      "project_years": 3,
+      "description": "Twelve-month pilot of six autonomous picking robots in the Cairo distribution centre, with a 24-month support contract. Benefit is 14% higher pick rate during peak season and 3 FTE reassigned to quality control. Three written quotes were obtained; Locus was the middle quote with the shortest payback. SOC 2 Type II report is current."
+    }
+  },
+  {
+    "case_id": "case-3-tier3-erp-migration-phase-2",
+    "expected_doa_tier": "tier 3 - chief executive officer, investment committee",
+    "exercises": "tier 3, long payback above the 24 month guardrail, multi-year NPV",
+    "proposal": {
+      "title": "ERP migration phase 2",
+      "department": "Finance",
+      "vendor": "Nexus ERP Partners",
+      "amount": 240000.0,
+      "expected_annual_benefit": 88000.0,
+      "project_years": 5,
+      "description": "Second phase of the finance ERP migration covering consolidation, intercompany eliminations and fixed assets. Five-year programme with implementation in year one. Benefit is 88000 USD per year from closing-cycle reduction and retired legacy licences. Payback is beyond 24 months, so the committee must weigh the multi-year NPV against the delivery risk."
+    }
+  },
+  {
+    "case_id": "case-4-escalation-transcription-vendor",
+    "expected_doa_tier": "tier 2 - chief financial officer",
+    "exercises": "escalation: high vendor risk, negative NPV, ROI below 20%",
+    "proposal": {
+      "title": "Customer support call transcription",
+      "department": "Customer Experience",
+      "vendor": "Verbatim AI",
+      "amount": 96500.0,
+      "expected_annual_benefit": 52000.0,
+      "project_years": 2,
+      "description": "Transcription and summarisation of 40000 support calls per year using an offshore speech model. The vendor hosts in a region outside the EEA and the United States, has 14 months of trading history and no SOC 2 report. Benefit is 52000 USD per year from shorter handling time. NPV is negative over the two-year horizon and the vendor risk assessment is high, so this should escalate for human review rather than be approved by the CFO alone."
+    }
+  }
+]
